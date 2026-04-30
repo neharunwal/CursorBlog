@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="c1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff7a18"/>
+      <stop offset="100%" stop-color="#af002d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#c1)"/>
+  <circle cx="930" cy="210" r="180" fill="#ffffff20"/>
+  <text x="80" y="320" font-family="Arial, sans-serif" font-size="72" fill="#fff">Company Spotlight</text>
+  <text x="80" y="385" font-family="Arial, sans-serif" font-size="34" fill="#fff1eb">Innovation | Markets | Scale</text>
+</svg>

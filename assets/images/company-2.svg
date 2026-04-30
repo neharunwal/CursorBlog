@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="c2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#11998e"/>
+      <stop offset="100%" stop-color="#38ef7d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#c2)"/>
+  <path d="M0 510 C180 430 330 620 540 540 C760 450 940 620 1200 500 L1200 675 L0 675 Z" fill="#ffffff1f"/>
+  <text x="80" y="320" font-family="Arial, sans-serif" font-size="72" fill="#fff">Global Company Trends</text>
+  <text x="80" y="385" font-family="Arial, sans-serif" font-size="34" fill="#f1fff8">Operations | Product | Leadership</text>
+</svg>

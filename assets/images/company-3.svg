@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="c3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#654ea3"/>
+      <stop offset="100%" stop-color="#eaafc8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#c3)"/>
+  <rect x="130" y="140" width="220" height="120" rx="14" fill="#ffffff20"/>
+  <rect x="390" y="220" width="280" height="150" rx="14" fill="#ffffff19"/>
+  <rect x="720" y="130" width="330" height="180" rx="14" fill="#ffffff24"/>
+  <text x="80" y="500" font-family="Arial, sans-serif" font-size="72" fill="#fff">Company Analysis</text>
+  <text x="80" y="565" font-family="Arial, sans-serif" font-size="34" fill="#fff5fb">Public & Private Market Leaders</text>
+</svg>

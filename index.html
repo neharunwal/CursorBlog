@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Next Wave Journal</title>
+  <meta name="description" content="Weekly long-form blogs on technology, companies, and future trends.">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <h1>The Next Wave Journal</h1>
+      <p class="sub">Long-form weekly stories on technology, companies, and the forces shaping tomorrow.</p>
+      <button type="button" id="toggleFilters" class="ghost filter-toggle">Show filters</button>
+      <form id="filters" class="toolbar is-collapsed">
+        <label>From date<input id="fromDate" type="date"></label>
+        <label>To date<input id="toDate" type="date"></label>
+        <label>Category
+          <select id="categorySelect">
+            <option value="all">All categories</option>
+          </select>
+        </label>
+        <label class="grow">Search
+          <input id="searchInput" type="search" placeholder="Search title, summary, ticker, use cases...">
+        </label>
+        <button type="submit" id="searchBtn">Search</button>
+        <button type="button" id="showAllBtn" class="ghost">Show all blogs</button>
+      </form>
+      <div class="meta">
+        <span id="totalCount" class="pill"></span>
+        <span id="shownCount" class="pill"></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="recent-row-wrap">
+      <h2 class="section-title">Recent Highlights</h2>
+      <div id="recentRow" class="recent-row"></div>
+    </section>
+
+    <div class="list-head">
+      <h2 class="section-title">All Blogs</h2>
+      <label class="list-mode-label">View mode
+        <select id="viewMode">
+          <option value="pagination">Pagination</option>
+          <option value="infinite">Infinite scroll</option>
+        </select>
+      </label>
+    </div>
+    <section id="posts" class="grid"></section>
+    <div id="loadMoreWrap" class="load-more-wrap">
+      <button type="button" id="loadMoreBtn">Load more blogs</button>
+    </div>
+    <p id="emptyState" class="empty" hidden>No matching blogs found for the selected filters.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      References include official company pages, Wikipedia detail pages, and image references noted in each post.
+    </div>
+  </footer>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
